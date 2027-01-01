@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@theme {
+  --color-champagne-gold: #b8925a;
+  --color-light-primary: #98214c;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #b83b64;
+  --color-light-on-primary-container: #ffe4e8;
+  --color-light-secondary: #894c5c;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #feb2c3;
+  --color-light-on-secondary-container: #7b4150;
+  --color-light-tertiary: #005e22;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #007a2e;
+  --color-light-on-tertiary-container: #a1ffa8;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-background: #fff8f7;
+  --color-light-on-background: #24191b;
+  --color-light-surface: #fff8f7;
+  --color-light-surface-dim: #ead5d8;
+  --color-light-surface-bright: #fff8f7;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #fff0f2;
+  --color-light-surface-container: #ffe9ec;
+  --color-light-surface-container-high: #f9e3e6;
+  --color-light-surface-container-highest: #f3dde0;
+  --color-light-on-surface: #24191b;
+  --color-light-surface-variant: #fadbe0;
+  --color-light-on-surface-variant: #564146;
+  --color-light-outline: #8a7175;
+  --color-light-outline-variant: #ddbfc4;
+  --color-light-inverse-surface: #3a2d30;
+  --color-light-inverse-on-surface: #ffecef;
+  --color-light-inverse-primary: #ffb1c3;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 56px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-headline-lg: 34px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0.15px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0.15px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--letter-spacing: 0.5px;
+  --text-mono-md--font-weight: 500;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@keyframes drawer-slide-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes backdrop-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-drawer-in {
+  animation: drawer-slide-in 260ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-backdrop-in {
+  animation: backdrop-fade-in 200ms ease-out forwards;
+}
+
+.animate-modal-in {
+  animation: modal-scale-in 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}

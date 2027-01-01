@@ -1,0 +1,6 @@
+{
+  "name": "Crown Star — Tienda Online",
+  "description": "Tienda online de cosméticos Crown Star. Elige tus tonos favoritos, arma tu pedido y recíbelo con envío online o retiro en Mall Valle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
